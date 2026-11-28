@@ -1,0 +1,17 @@
+# Firebase App Hosting Configuration (Cloud Run backed managed runtime)
+runConfig:
+  cpu: 2
+  memoryMiB: 1024
+  concurrency: 80
+  minInstances: 1
+  maxInstances: 20
+
+env:
+  - variable: CLOUD_RUNTIME
+    value: firebase-app-hosting
+    availability:
+      - RUNTIME
+  - variable: WEBHOOK_SECRET
+    secret: kronvex-webhook-secret
+    availability:
+      - RUNTIME

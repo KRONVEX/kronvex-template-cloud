@@ -1,0 +1,17 @@
+# Contabo Automatic HTTPS / HTTP3 Reverse Proxy with OWASP Security Headers
+{$API_DOMAIN:api.example.com} {
+  encode zstd gzip
+
+  header {
+    Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+    X-Content-Type-Options "nosniff"
+    X-Frame-Options "DENY"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    -Server
+  }
+
+  reverse_proxy api:8787 {
+    health_uri /healthz
+    health_interval 15s
+  }
+}

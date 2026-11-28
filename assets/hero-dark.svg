@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="KRONVEX Cloud Core Flagship Banner Dark">
+  <defs>
+    <linearGradient id="clBgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050912" />
+      <stop offset="55%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#08172B" />
+    </linearGradient>
+    <radialGradient id="clGlowC" cx="16%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="clGridD" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00D4FF" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="20" fill="url(#clBgD)" />
+  <rect width="1200" height="360" rx="20" fill="url(#clGridD)" />
+  <rect width="1200" height="360" rx="20" fill="url(#clGlowC)" />
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#1E3558" stroke-width="1.5" />
+
+  <g transform="translate(56, 54)">
+    <polygon points="34,2 64,19 64,53 34,70 4,53 4,19" fill="#08101E" stroke="#00D4FF" stroke-width="2.5" />
+    <polygon points="18,28 26,23 32,28 26,33" fill="#22E53A" />
+    <polygon points="50,28 42,23 36,28 42,33" fill="#22E53A" />
+    <polygon points="29,37 39,37 34,47" fill="#FFE024" />
+    <polygon points="34,49 40,55 34,61 28,55" fill="#FF2E4C" />
+  </g>
+
+  <rect x="144" y="64" width="530" height="28" rx="14" fill="#0B1930" stroke="#1E3A63" />
+  <circle cx="162" cy="78" r="4.5" fill="#22E53A" />
+  <text x="176" y="82" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#00D4FF" letter-spacing="1">HONO 4 · 9 CLOUDS · USAGE BILLING · 402 PAYWALL · OPENAPI 3.1</text>
+
+  <text x="56" y="176" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="44" font-weight="900" fill="#F8FAFC" letter-spacing="-0.8">KRONVEX Cloud Core</text>
+  <text x="56" y="214" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18.5" font-weight="500" fill="#94A3B8">Universal Multi-Cloud Edge Backend, Usage Metering and FinOps Platform</text>
+
+  <g transform="translate(56, 250)">
+    <rect x="0" y="0" width="136" height="58" rx="12" fill="#0D192F" stroke="#1D3559" />
+    <text x="16" y="26" font-family="ui-monospace, monospace" font-size="18" font-weight="800" fill="#00D4FF">9 Clouds</text>
+    <text x="16" y="45" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">GCP to Contabo</text>
+
+    <rect x="150" y="0" width="142" height="58" rx="12" fill="#0D192F" stroke="#1D3559" />
+    <text x="166" y="26" font-family="ui-monospace, monospace" font-size="18" font-weight="800" fill="#22E53A">Idempotent</text>
+    <text x="166" y="45" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Usage Metering</text>
+
+    <rect x="306" y="0" width="138" height="58" rx="12" fill="#0D192F" stroke="#1D3559" />
+    <text x="322" y="26" font-family="ui-monospace, monospace" font-size="18" font-weight="800" fill="#FFE024">HTTP 402</text>
+    <text x="322" y="45" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Agentic Paywall</text>
+
+    <rect x="458" y="0" width="152" height="58" rx="12" fill="#0D192F" stroke="#1D3559" />
+    <text x="474" y="26" font-family="ui-monospace, monospace" font-size="18" font-weight="800" fill="#188AFF">InfraPulse</text>
+    <text x="474" y="45" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Zero-Downtime</text>
+  </g>
+
+  <g transform="translate(730, 50)">
+    <rect width="414" height="258" rx="16" fill="#081122" stroke="#22406E" stroke-width="1.4" />
+    <rect width="414" height="36" rx="16" fill="#0E1D36" />
+    <circle cx="22" cy="18" r="5" fill="#FF2E4C" />
+    <circle cx="40" cy="18" r="5" fill="#FFE024" />
+    <circle cx="58" cy="18" r="5" fill="#22E53A" />
+    <text x="80" y="22" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">deploy/ — 9 Supported Cloud Targets</text>
+
+    <text x="20" y="66" font-family="ui-monospace, monospace" font-size="12" fill="#00D4FF">✔ Google Cloud (Cloud Run v2 + Cloud SQL)</text>
+    <text x="20" y="92" font-family="ui-monospace, monospace" font-size="12" fill="#3898FF">✔ Microsoft Azure (Container Apps + PG)</text>
+    <text x="20" y="118" font-family="ui-monospace, monospace" font-size="12" fill="#FFE024">✔ Amazon AWS (ECS Fargate + Lambda + RDS)</text>
+    <text x="20" y="144" font-family="ui-monospace, monospace" font-size="12" fill="#22E53A">✔ Oracle Cloud OCI (Always-Free ARM A1)</text>
+    <text x="20" y="170" font-family="ui-monospace, monospace" font-size="12" fill="#22E53A">✔ Contabo VPS (Docker + Caddy Auto-TLS)</text>
+    <text x="20" y="196" font-family="ui-monospace, monospace" font-size="12" fill="#FFE024">✔ Firebase (App Hosting + Functions v2)</text>
+    <text x="20" y="222" font-family="ui-monospace, monospace" font-size="12" fill="#00D4FF">✔ Cloudflare Workers · Vercel · Kubernetes</text>
+  </g>
+</svg>

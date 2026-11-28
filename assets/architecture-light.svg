@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="KRONVEX Cloud Core Multi-Cloud Architecture Light">
+  <rect width="1200" height="320" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="40" y="42" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#0369A1" letter-spacing="1.2">UNIVERSAL HONO 4 CORE TO 9 CLOUDS AND USAGE-BASED BILLING ARCHITECTURE</text>
+
+  <rect x="40" y="72" width="235" height="204" rx="14" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="60" y="102" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#059669">01 · EDGE GUARD</text>
+  <text x="60" y="134" font-family="system-ui, sans-serif" font-size="12" fill="#0A1220">OWASP Security Headers</text>
+  <text x="60" y="158" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Token-Bucket Rate Limit</text>
+  <text x="60" y="182" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Request-ID Tracing</text>
+  <text x="60" y="206" font-family="system-ui, sans-serif" font-size="12" fill="#475569">HMAC-SHA256 Webhooks</text>
+  <text x="60" y="232" font-family="ui-monospace, monospace" font-size="11.5" fill="#B45309">HTTP 402 Paywall Gate</text>
+  <text x="60" y="256" font-family="ui-monospace, monospace" font-size="11" fill="#0369A1">/healthz and /readyz</text>
+
+  <path d="M281 174 L326 174" stroke="#0369A1" stroke-width="2" />
+  <polygon points="326,168 338,174 326,180" fill="#0369A1" />
+
+  <rect x="344" y="72" width="268" height="204" rx="14" fill="#EFF6FF" stroke="#0369A1" stroke-width="1.5" />
+  <text x="364" y="102" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#0369A1">02 · BILLING AND FINOPS</text>
+  <text x="364" y="134" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0A1220">Idempotent Event Metering</text>
+  <text x="364" y="160" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• SUM / COUNT / MAX / UNIQUE</text>
+  <text x="364" y="184" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Prepaid Wallets and Invoices</text>
+  <text x="364" y="208" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• Stripe / Polar / Lemon / PayTabs</text>
+  <text x="364" y="232" font-family="system-ui, sans-serif" font-size="12" fill="#334155">• OpenAPI 3.1 + Postman v2.1</text>
+  <text x="364" y="256" font-family="ui-monospace, monospace" font-size="11" fill="#059669">Zero-Downtime PG16 + RLS</text>
+
+  <path d="M618 174 L662 174" stroke="#059669" stroke-width="2" />
+  <polygon points="662,168 674,174 662,180" fill="#059669" />
+
+  <rect x="680" y="72" width="224" height="204" rx="14" fill="#FFFFFF" stroke="#CBD5E1" />
+  <text x="700" y="102" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#B45309">03 · 5 ADAPTERS</text>
+  <text x="700" y="136" font-family="ui-monospace, monospace" font-size="11.5" fill="#0A1220">adapters/node.ts</text>
+  <text x="700" y="162" font-family="ui-monospace, monospace" font-size="11.5" fill="#0369A1">adapters/cloudflare.ts</text>
+  <text x="700" y="188" font-family="ui-monospace, monospace" font-size="11.5" fill="#B45309">adapters/aws-lambda.ts</text>
+  <text x="700" y="214" font-family="ui-monospace, monospace" font-size="11.5" fill="#059669">adapters/firebase.ts</text>
+  <text x="700" y="240" font-family="ui-monospace, monospace" font-size="11.5" fill="#1D4ED8">adapters/vercel.ts</text>
+
+  <path d="M910 174 L946 174" stroke="#1D4ED8" stroke-width="2" />
+  <polygon points="946,168 958,174 946,180" fill="#1D4ED8" />
+
+  <rect x="964" y="72" width="196" height="204" rx="14" fill="#FFFFFF" stroke="#1D4ED8" />
+  <text x="982" y="102" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#1D4ED8">04 · 9 CLOUDS</text>
+  <text x="982" y="130" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0A1220">GCP · Azure · AWS</text>
+  <text x="982" y="156" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#059669">Oracle Cloud (OCI)</text>
+  <text x="982" y="182" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#059669">Contabo NVMe VPS</text>
+  <text x="982" y="208" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#B45309">Firebase Functions</text>
+  <text x="982" y="234" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0369A1">Cloudflare · Vercel</text>
+  <text x="982" y="258" font-family="ui-monospace, monospace" font-size="11" fill="#475569">Kubernetes + Docker</text>
+</svg>
